@@ -1,0 +1,18 @@
+# .NET build
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+
+# Input/Output data
+exhibitA-input.csv
+output_distribution_*.csv
+output_distribution_*.txt
